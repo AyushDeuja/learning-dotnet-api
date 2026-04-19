@@ -26,3 +26,4 @@ D:\Dotnet\First Project\WebApplication1\obj\Debug\net10.0\refint\WebApplication1
 D:\Dotnet\First Project\WebApplication1\obj\Debug\net10.0\WebApplication1.pdb
 D:\Dotnet\First Project\WebApplication1\obj\Debug\net10.0\WebApplication1.genruntimeconfig.cache
 D:\Dotnet\First Project\WebApplication1\obj\Debug\net10.0\ref\WebApplication1.dll
+D:\Dotnet\First Project\WebApplication1\obj\Debug\net10.0\WebApplication1.sourcelink.json

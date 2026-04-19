@@ -1,3 +1,30 @@
 @baseUrl = http://localhost:5112
 
-GET {{baseUrl}}
+### Create a new todo
+POST {{baseUrl}}/todos
+Content-Type: application/json
+
+{
+    "Id": 1,
+    "Name": "Buy groceries",
+    "DueDate": "2026-04-01",
+    "IsCompleted": false
+}
+
+### Get all todos
+GET {{baseUrl}}/todos
+
+### Get a specific todo by ID
+GET {{baseUrl}}/todos/false
+
+### Update a todo
+PUT {{baseUrl}}/todos/1
+Content-Type: application/json
+
+{
+    "Name": "Buy groceries and cook dinner",
+    "IsCompleted": false
+}
+
+### Delete a todo
+DELETE {{baseUrl}}/todos/1

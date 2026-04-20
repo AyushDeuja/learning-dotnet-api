@@ -7,7 +7,7 @@ Content-Type: application/json
 {
     "Id": 1,
     "Name": "Buy groceries",
-    "DueDate": "2026-04-01",
+    "DueDate": "2026-04-25",
     "IsCompleted": false
 }
 

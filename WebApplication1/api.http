@@ -5,9 +5,9 @@ POST {{baseUrl}}/todos
 Content-Type: application/json
 
 {
-    "Id": 1,
-    "Name": "Buy groceries",
-    "DueDate": "2026-04-25",
+    "Id": 2,
+    "Name": "Buy goods",
+    "DueDate": "2026-04-21",
     "IsCompleted": false
 }
 
@@ -15,7 +15,7 @@ Content-Type: application/json
 GET {{baseUrl}}/todos
 
 ### Get a specific todo by ID
-GET {{baseUrl}}/todos/false
+GET {{baseUrl}}/todos/1
 
 ### Update a todo
 PUT {{baseUrl}}/todos/1

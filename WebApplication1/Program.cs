@@ -6,6 +6,13 @@ var app = builder.Build();
 
 app.UseRewriter(new RewriteOptions().AddRedirect("tasks/(.*)", "todos/$1"));
 
+app.Use(async (context, next) =>
+{
+    Console.WriteLine($"Request: {context.Request.Method} {context.Request.Path}");
+    await next(context);
+    Console.WriteLine($"Response: {context.Response.StatusCode}");
+});
+
 var todos = new List<Todo>();
 
 app.MapDelete("/todos/{id}", (int id) =>

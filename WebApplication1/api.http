@@ -28,3 +28,6 @@ Content-Type: application/json
 
 ### Delete a todo
 DELETE {{baseUrl}}/todos/1
+
+### redirect from /tasks to /todos
+GET {{baseUrl}}/tasks/1
